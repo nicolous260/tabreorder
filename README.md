@@ -11,4 +11,4 @@ Not yet confirmed working on a device.
 Test tapping AND swiping each tab, badges, and opening from a notification.
 If it misbehaves, turn off Separate Groups / Hide Tabs in WaEnhancer and retest.
 To change the order, edit `ORDER` in Hook.java.
-Debug APKs from CI get a new signing key each run: uninstall the old one before updating.
+arm64 phones only. APKs from CI get a new signing key each run: uninstall the old one before updating.

@@ -1,5 +1,5 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
-    <application android:label="Tab Reorder">
+    <application android:label="Tab Reorder" android:icon="@mipmap/ic_launcher">
         <meta-data android:name="xposedmodule" android:value="true" />
         <meta-data android:name="xposeddescription" android:value="WhatsApp tabs: Chats, Updates, Calls, You" />
         <meta-data android:name="xposedminversion" android:value="93" />
