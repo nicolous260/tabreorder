@@ -1,6 +1,6 @@
 # Tab Reorder (LSPosed): Chats, Updates, Calls, You
 
-Not yet built or tested on a device.
+Not yet confirmed working on a device.
 
 1. Push this folder to a GitHub repo (include the hidden `.github` folder).
 2. Actions > Build APK > download `tabreorder-apk`, unzip, install.

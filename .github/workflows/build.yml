@@ -10,6 +10,9 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with: { gradle-version: '8.9' }
       - run: gradle :app:assembleDebug --no-daemon
+      - name: Check native library is stored uncompressed
+        run: |
+          unzip -Zv app/build/outputs/apk/debug/app-debug.apk lib/arm64-v8a/libdexkit.so | grep -E "compression method: +none"
       - uses: actions/upload-artifact@v4
         with:
           name: tabreorder-apk
